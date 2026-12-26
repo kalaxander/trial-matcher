@@ -1,0 +1,11 @@
+# Rules for the AI
+- Build one phase at a time; stop for review after each.
+- No libraries outside Architecture.md without asking.
+- Keep API keys in environment variables, never in code.
+- Use synthetic patient data only. Never log patient input.
+- Network calls need a timeout and a readable error.
+- Missing information means "unknown", never "eligible".
+- Every verdict quotes its criterion and links the trial.
+- Show: "Not medical advice. Confirm with the study team."
+- Add a test for each rule in filters.py.
+- An exclusion may be marked 'not met' only if the patient text explicitly negates it or gives a contradicting number. Silence means 'unknown'.
