@@ -16,6 +16,7 @@ what the patient's details do and do not answer. Built to be cautious: missing i
 
 Safety rules enforced in code: a "met"/"not met" needs a quote from the patient text; an exclusion is cleared only by an
 explicit negation or a contradicting number; the overall result is computed in code, not by the model.
+<img width="1352" height="817" alt="image" src="https://github.com/user-attachments/assets/b0c04ab0-9a07-41c7-ae89-86f5279e8c63" />
 
 ## Run
     pip install -r requirements.txt
